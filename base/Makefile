@@ -1,4 +1,4 @@
-CXX = ccache g++ # or just g++ (slower)
+CXX = ccache g++ # or g++ (slower)
 CXXFLAGS = -std=c++20 -O2 -D LOCAL
 
 run: main

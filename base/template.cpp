@@ -1,44 +1,26 @@
 // designed by cube
 #include <bits/stdc++.h>
 using namespace std;
-using ll = long long;
-
-#define all(x) (x).begin(), (x).end()
+using ll=long long;
 #define pb push_back
-#define sz(x) ((int)(x).size())
-const char nl = '\n';
-const ll INF = (ll)1e18;
-#define int long long
-#define YES cout << "YES\n"
-#define NO cout << "NO\n"
-#define pii pair<int, int>
-
-
-#ifdef LOCAL
-#include <chrono>
-auto start = chrono::high_resolution_clock::now();
-void runms() {
-    auto end = chrono::high_resolution_clock::now();
-    auto dur = chrono::duration_cast<chrono::milliseconds>(end- start);
-    cerr << "\n" << dur.count() << "ms\n";
-}
-#else
-void runms() {}
-#endif
-
+const char nl='\n';
+//#define int ll
+#define ff first
+#define ss second
+#define pii pair<int,int>
+#define NO cout<<"No"<<nl
+#define YES cout<<"Yes"<<nl
 void solve() {
-    int n;
-    cin >> n;
-    cout << n-(n%2) << nl;
+	int n;
+    cin>>n;
+    cout<<n*n+1<<nl;
 }
-
 signed main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-
-    int tcs = 1;
-    // cin >> tcs;
-    while (tcs--)
-      solve();
-    runms();
+	ios::sync_with_stdio(false);
+	cin.tie(nullptr);
+	int tcs=1;
+	//cin>>tcs;
+	while (tcs--) {
+		solve();
+	}
 }
